@@ -1,0 +1,6 @@
+pytest
+vitest
+hashlib
+itertools
+typing
+sys
